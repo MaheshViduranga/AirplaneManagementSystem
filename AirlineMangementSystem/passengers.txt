@@ -1,0 +1,3 @@
+janaka,F002,55
+amara,F09,2
+Kamal,F09,5
